@@ -1,5 +1,7 @@
 # Knowledge Base MCP
 
+> **Archived.** The AWS deployment (CloudFormation stack, ECR, Lambdas, DynamoDB) and its CI/CD deploy job were removed in 2026-12. CI now only runs lint, tests and `cdk synth`. The code is kept for reference.
+
 A personal MCP server that exposes a [MkDocs-based knowledge base](https://github.com/igormcsouza/knowledge-base) to AI assistants, so concepts, weak spots, and past fixes can be recalled by asking, instead of manually searching the docs site.
 
 ## Architecture
